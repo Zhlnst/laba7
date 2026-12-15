@@ -64,7 +64,6 @@ build:
     needs: build
     runs-on: ubuntu-latest
     if: github.ref == 'refs/heads/main'
-    environment: production
     steps:
       - uses: actions/checkout@v4
       - run: mkdir -p public
