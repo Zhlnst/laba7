@@ -1,0 +1,25 @@
+{
+  "name": "laba7",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node app.js",
+    "lint": "eslint .",
+    "test": "jest",
+    "build": "mkdir -p dist"
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "eslint": "^10.17.0",
+    "eslint-plugin-security": "^4.2.1",
+    "jest": "^30.5.2",
+    "supertest": "^7.3.2"
+  }
+}
